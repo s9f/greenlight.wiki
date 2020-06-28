@@ -5,11 +5,17 @@
 ## Greenlight customize
 
 `cd ~`
+
 `mv greenlight/ greenlight-old/`
+
 `git clone https://github.com/s9f/greenlight.git`
+
 `cd greenlight`
+
 `git status`
+
 `git fetch upstream   # - evtl. Konflikte auflösen`
+
 
 ### Copy previously generated local production configs
 `cp -r ~/greenlight-old/* .`
