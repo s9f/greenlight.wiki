@@ -64,13 +64,13 @@ e.g. admin user: info@meinsystem.de:MVFdtnei01D
 
 ### add SMTP to .env 
 
-`SMTP_SERVER=smtp.sendgrid.net`
-`SMTP_PORT=587`
-`SMTP_DOMAIN=kibichat.com`
-`SMTP_USERNAME=mail@providerly.com`
-`SMTP_PASSWORD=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`
-`SMTP_AUTH=plain`
-`SMTP_STARTTLS_AUTO=true`
+`SMTP_SERVER=smtp.sendgrid.net
+SMTP_PORT=587
+SMTP_DOMAIN=kibichat.com
+SMTP_USERNAME=apikey
+SMTP_PASSWORD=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
+SMTP_AUTH=plain
+SMTP_STARTTLS_AUTO=true`
 
 ## Customize ~/greenlight/.env
 
